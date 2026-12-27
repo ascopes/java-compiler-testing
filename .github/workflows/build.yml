@@ -60,15 +60,17 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os-name: [ubuntu-latest]
-        java-version:
-          - 21  # LTS
-          - 25  # LTS
         include:
-          - os-name: windows-11-arm
-            java-version: 23  # Latest Temurin for ARM
-          - os-name: macos-latest
+          - os-name: ubuntu-latest
             java-version: 21
+          - os-name: ubuntu-latest
+            java-version: 25
+          - os-name: ubuntu-latest
+            java-version: 27
+          - os-name: windows-11-arm
+            java-version: 25
+          - os-name: windows-11-arm
+            java-version: 27
 
     steps:
       - name: Checkout repository
