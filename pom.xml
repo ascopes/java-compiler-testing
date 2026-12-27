@@ -90,7 +90,7 @@
   <properties>
     <!-- Dependencies -->
     <assertj.version>4.0.0-M1</assertj.version>
-    <awaitility.version>4.4.0</awaitility.version>
+    <awaitility.version>4.4.1</awaitility.version>
     <errorprone.version>2.54.0</errorprone.version>
     <fuzzywuzzy.version>1.4.0</fuzzywuzzy.version>
     <jspecify.version>1.0.1</jspecify.version>
@@ -115,7 +115,7 @@
     <maven-invoker-plugin.version>3.10.1</maven-invoker-plugin.version>
     <maven-release-plugin.version>3.0.0-M7</maven-release-plugin.version>
     <maven-resources-plugin.version>3.5.0</maven-resources-plugin.version>
-    <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
+    <maven-source-plugin.version>3.5.0</maven-source-plugin.version>
     <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
 
     <!-- Plugin dependencies -->
